@@ -1,0 +1,287 @@
+kode_kabupaten_kota,nama_kabupaten_kota,tipologi,total_keluarga,dimensi,kode_indikator,nama_indikator,status_respons,jumlah,persentase
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,56438.0,69.74
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,374.0,0.46
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,3163.0,3.91
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,4119.0,5.09
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,9717.0,12.01
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,2879.0,3.56
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,3972.0,4.91
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,80928.0,95.85
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,3502.0,4.15
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,81.15480279521498
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,55.469619803387424
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,68.56804453393343
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,86.44676063010778
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,96.77365865213787
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,96.43373208575152
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,66.72983536657586
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,87.12069169726401
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,33.171858344190454
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,10.230960559042995
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Kemandirian,KEM_INTERNET,Akses Internet,YA,,77.3030913182518
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,97.43219234869123
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,69.10458367878715
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,44.660665640175296
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,43.554423783015515
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,0.7713490465474357
+1501,Kabupaten Kerinci,Agraris Dataran Tinggi,84430,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,5.58450787634727
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,66218.0,63.86
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,163.0,0.16
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,7477.0,7.21
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,3721.0,3.59
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,13772.0,13.28
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,1854.0,1.79
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,9928.0,9.57
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,103691.0,94.75
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,5745.0,5.25
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,87.27453811151112
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,64.18011366751338
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,71.18656457301584
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,93.36909047714771
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,97.92310082052595
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,92.60978417792073
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,56.498419254034104
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,91.28853639370625
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,42.49739588092323
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,8.536028215858629
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Kemandirian,KEM_INTERNET,Akses Internet,YA,,83.27972807514482
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,97.71842619835164
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,78.42784305842365
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,51.906032418998194
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,41.44843844227993
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,0.8735220482081834
+1502,Kabupaten Merangin,Agraris dan Perkebunan,109442,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,4.54944171341898
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,41480.0,53.13
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,104.0,0.13
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,5482.0,7.02
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,3006.0,3.85
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,16675.0,21.36
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,1128.0,1.44
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,9841.0,12.61
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,78071.0,94.53
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,4518.0,5.47
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,86.67925853280545
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,62.69417505115445
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,64.95828944341531
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,89.73036455873985
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,97.31454239463393
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,93.36021212451419
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,54.76008862736551
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,89.68314506071943
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,45.357354739505766
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,6.121584153620767
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Kemandirian,KEM_INTERNET,Akses Internet,YA,,82.51062438705459
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,97.27337667841101
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,76.85639218819998
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,54.422287603065634
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,49.130071555700844
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,1.0255106364946183
+1503,Kabupaten Sarolangun,Agraris dan Pertambangan,82593,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,5.20988461491894
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,42132.0,55.27
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,181.0,0.24
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,5491.0,7.2
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,2888.0,3.79
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,14479.0,19.0
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,1789.0,2.35
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,8877.0,11.65
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,76225.0,92.91
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,5816.0,7.09
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,87.9476365763877
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,63.61741547012506
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,71.89853977231174
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,91.3142049194315
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,97.53175202944833
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,94.71855878696277
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,60.40930255235123
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,90.68525876989835
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,43.74466736549572
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,7.102459715755345
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Kemandirian,KEM_INTERNET,Akses Internet,YA,,86.8262597206309
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,95.8216523244192
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,77.643158382292
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,54.10887106603934
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,67.97615855293631
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,1.0266083225664904
+1504,Kabupaten Batanghari,Agraris dan Perkebunan,82042,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,4.9925647838911775
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,44165.0,40.66
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,548.0,0.5
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,7549.0,6.95
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,2831.0,2.61
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,32765.0,30.16
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,2084.0,1.92
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,18111.0,16.67
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,108624.0,92.67
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,8595.0,7.33
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,90.50084882401617
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,67.06477508296295
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,71.91714795130565
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,87.9057506760734
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,98.50282799157148
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,96.17389375623821
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,63.289001117547194
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,92.68902329787325
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,45.84246849967156
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,5.113418244171266
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Kemandirian,KEM_INTERNET,Akses Internet,YA,,87.14820723249247
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,98.70586328388258
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,81.63383694047995
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,56.46001996229345
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,53.50065261343957
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,0.9492753005007635
+1505,Kabupaten Muaro Jambi,Peri-Urban dan Perkebunan,117221,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,3.553117615444332
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,43491.0,53.59
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,2993.0,3.69
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,4720.0,5.82
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,2110.0,2.6
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,17968.0,22.14
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,1258.0,1.55
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,8261.0,10.18
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,81148.0,92.77
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,6320.0,7.23
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,89.420251746333
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,64.89727789273914
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,68.23103042220673
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,90.22510832409196
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,97.96156352536327
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,94.9570705049789
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,45.26517966365227
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,87.43554859435915
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,43.54914312499286
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,5.048645805942677
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Kemandirian,KEM_INTERNET,Akses Internet,YA,,85.17188946941202
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,98.31368827813283
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,80.26500817432462
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,53.3789113857481
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,44.85017549074529
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,0.7354034000617361
+1506,Kabupaten Tanjung Jabung Barat,Pesisir Pantai,87469,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,3.64586310578605
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,42825.0,66.2
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,3730.0,5.77
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,3913.0,6.05
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,1646.0,2.54
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,7088.0,10.96
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,659.0,1.02
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,4599.0,7.11
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,64695.0,91.93
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,5683.0,8.07
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,87.06895326863784
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,60.18243560051718
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,67.99136130489762
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,92.00636535428596
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,97.7877552180276
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,95.3282846222702
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,46.629061820661825
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,91.72219775223427
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,41.04090592631534
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,5.781389863741635
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Kemandirian,KEM_INTERNET,Akses Internet,YA,,83.903326181782
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,97.53058353817082
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,76.45103081797645
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,50.529262158821275
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,38.03583353461872
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,0.7899859337036983
+1507,Kabupaten Tanjung Jabung Timur,Pesisir Pantai,70381,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,4.177263750159844
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,52735.0,54.58
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,148.0,0.15
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,8696.0,9.0
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,3689.0,3.82
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,16600.0,17.18
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,2257.0,2.34
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,12028.0,12.45
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,96622.0,92.95
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,7325.0,7.05
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,85.73462496753278
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,62.910409712268276
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,68.05321738126618
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,89.71823262883474
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,96.31076180123327
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,94.01063962828641
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,63.10184606208694
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,87.67496224182547
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,43.638829833286835
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,8.236573000740734
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Kemandirian,KEM_INTERNET,Akses Internet,YA,,83.33734163211514
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,95.91538320939674
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,77.20175852084155
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,55.74645746553665
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,42.47000990851459
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,1.0228376831391712
+1508,Kabupaten Bungo,Agraris dan Jasa,103951,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,5.372723687121817
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,68953.0,71.71
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,141.0,0.15
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,5693.0,5.92
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,2139.0,2.22
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,11104.0,11.55
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,1093.0,1.14
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,6547.0,6.81
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,96161.0,94.39
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,5717.0,5.61
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,89.02237926972909
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,65.05202198665097
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,76.455634079309
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,94.39242245779347
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,96.64310954063605
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,95.3749509226541
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,65.32096584216725
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,93.83490380840203
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,43.68767177071064
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,6.648998822143698
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Kemandirian,KEM_INTERNET,Akses Internet,YA,,85.52610914801727
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,97.08873184138201
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,80.95013741656851
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,53.15371024734983
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,34.92442088731841
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,1.048782881821751
+1509,Kabupaten Tebo,Agraris dan Perkebunan,101880,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,4.027287004318807
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,3647.0,2.57
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,183.0,0.13
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,17809.0,12.53
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,12886.0,9.07
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,55391.0,38.98
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,9844.0,6.93
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,42026.0,29.57
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,142114.0,89.48
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,16706.0,10.52
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,89.7141417957436
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,62.595391008689084
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,75.57675355748647
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,88.51592998362928
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,98.19921924190908
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,97.25223523485708
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,73.85153003400076
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,90.62775469084498
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,41.85304117869286
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,4.895479158796121
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Kemandirian,KEM_INTERNET,Akses Internet,YA,,92.40901649666289
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,98.91953154514545
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,77.95491751668555
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,51.13776602443018
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,81.69248205515677
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,0.6748205515678126
+1571,Kota Jambi,Pusat Perkotaan (Urban),158820,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,5.1920413046215845
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_PETANI,PETANI,TERCATAT,8735.0,30.86
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_NELAYAN,NELAYAN,TERCATAT,22.0,0.08
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_PEDAGANG,PEDAGANG,TERCATAT,5783.0,20.43
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_PNS_TNI_POLRI,PNS/TNI/POLRI,TERCATAT,2609.0,9.22
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_SWASTA,SWASTA,TERCATAT,6196.0,21.89
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_PENSIUNAN,PENSIUNAN,TERCATAT,1341.0,4.74
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_PEKERJA_LEPAS,PEKERJA LEPAS,TERCATAT,3362.0,11.88
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_JUMLAH_BEKERJA,JUMLAH BEKERJA,TERCATAT,28304.0,91.23
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketenagakerjaan,PEK_TIDAK_BEKERJA,TIDAK BEKERJA,TERCATAT,2721.0,8.77
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kebahagiaan,KEB_INTERAKSI,Interaksi Harian,YA,,80.4970025140205
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kebahagiaan,KEB_PENGASUHAN,Pengasuhan Bersama,YA,,49.597112099529426
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kebahagiaan,KEB_REKREASI,Rekreasi Bersama,YA,,67.67549796944499
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kebahagiaan,KEB_SOSIAL,Gotong Royong RT,YA,,86.55965964030167
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kemandirian,KEM_PENGHASILAN,Penghasilan Pokok,YA,,96.00979823373945
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kemandirian,KEM_MAKANAN,Pangan Beragam 2x,YA,,90.81093276606717
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kemandirian,KEM_RUMAH,Rumah Layak Huni,YA,,65.67395087990717
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kemandirian,KEM_ASET,Kepemilikan Aset,YA,,75.52053116740798
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kemandirian,KEM_SEKOLAH,Bebas Putus Sekolah,YA,,37.85212402501128
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kemandirian,KEM_SAKIT_DISABILITAS,Sakit/Disabilitas,YA,,6.433313994714111
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Kemandirian,KEM_INTERNET,Akses Internet,YA,,84.36794946174176
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketentraman,KET_IBADAH,Ibadah Rutin,YA,,96.16773029072391
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketentraman,KET_BUKU_NIKAH,Buku/Akta Nikah,YA,,73.09675755817702
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketentraman,KET_AKTA_LAHIR,Akta Lahir Anak,YA,,47.55688777154645
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketentraman,KET_BPJS,Jaminan BPJS,YA,,79.09495262038291
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketentraman,KET_KONFLIK,Konflik Internal,YA,,1.0176948365886676
+1572,Kota Sungai Penuh,Pusat Perkotaan (Urban),31026,Ketentraman,KET_CERAI,Perceraian Hidup,YA,,6.800747759943274
